@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Locução",
+  "description": "Um aplicativo web que utiliza a API Gemini do Google para gerar locuções profissionais a partir de texto com vozes de alta qualidade, com mixagem de áudio e geração de imagem para anúncios.",
+  "requestFramePermissions": []
+}
